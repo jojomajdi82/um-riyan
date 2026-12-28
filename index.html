@@ -157,6 +157,7 @@
       background: #f3efe7;
       border: 1px solid var(--line);
     }
+    .about-store.hidden { display: none; }
     .about-store h2 {
       margin: 0 0 18px;
       color: #b78545;
@@ -316,7 +317,7 @@
 
       <section class="grid" id="product-grid"></section>
 
-      <section class="about-store" aria-labelledby="about-title">
+      <section class="about-store" id="about-store" aria-labelledby="about-title">
         <h2 id="about-title">عن المتجر</h2>
         <div class="about-grid">
           <article class="about-item">
@@ -365,6 +366,8 @@
         (category === "all" || p.category === category) &&
         p.name.includes(term)
       );
+      const aboutStore = document.querySelector("#about-store");
+      if (aboutStore) aboutStore.classList.toggle("hidden", category !== "بخور");
       grid.innerHTML = filtered.map((p, i) => `
         <article class="card">
           <div class="image-wrap">
