@@ -151,6 +151,40 @@
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 22px;
     }
+    .about-store {
+      margin-top: 76px;
+      padding: 38px;
+      background: #f3efe7;
+      border: 1px solid var(--line);
+    }
+    .about-store h2 {
+      margin: 0 0 26px;
+      color: #b78545;
+      font-family: "Amiri", serif;
+      font-size: 34px;
+      font-weight: 700;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+    .about-item {
+      padding-right: 18px;
+      border-right: 2px solid #d5aa6a;
+    }
+    .about-item h3 {
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .about-item p {
+      margin: 0;
+      color: #625e55;
+      font-size: 15px;
+      line-height: 2;
+    }
     .card {
       min-width: 0;
       background: #fff;
@@ -231,6 +265,10 @@
       .search { display: none; }
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .card { padding: 5px; box-shadow: 0 6px 18px rgba(43, 38, 29, .06); }
+      .about-store { margin-top: 48px; padding: 24px 18px; }
+      .about-store h2 { font-size: 29px; margin-bottom: 20px; }
+      .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .about-item { padding-right: 14px; }
       .tabs { gap: 24px; margin-bottom: 22px; }
       .add { opacity: 1; transform: none; }
     }
@@ -264,6 +302,24 @@
       </div>
 
       <section class="grid" id="product-grid"></section>
+
+      <section class="about-store" aria-labelledby="about-title">
+        <h2 id="about-title">عن متجر أم ريان</h2>
+        <div class="about-grid">
+          <article class="about-item">
+            <h3>بخور الصندل</h3>
+            <p>يُعد ملك البخور في المناسبات، ويمتاز برائحته الفواحة والهادئة التي تثبت طويلًا في الملابس والأثاث.</p>
+          </article>
+          <article class="about-item">
+            <h3>الطلح والشاف</h3>
+            <p>من أشهر الأخشاب العطرية التي تُستخدم بشكل أساسي في طقوس «الدخان» للمرأة السودانية المتزوجة، لما لها من رائحة ترابية دافئة ومميزة ترتبط بالزينة والعناية بالبشرة.</p>
+          </article>
+          <article class="about-item">
+            <h3>الهبيل والمسك والعنبر</h3>
+            <p>تُخلط هذه المكونات مع السكر وأعواد الصندل وبعض العطور المركزة (مثل المجموع والسرتية وبت السودان) لتكوين خلطات بخور فاخرة ومعتقة تُعرف بالـ «شَفَ» أو البخور المخمّر.</p>
+          </article>
+        </div>
+      </section>
     </main>
   </div>
 
