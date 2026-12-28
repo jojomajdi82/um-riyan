@@ -6,7 +6,7 @@
   <title>أم ريان - متجر الأثاث والأكسسوارات</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #1b1b18;
@@ -35,15 +35,23 @@
       border-bottom: 1px solid var(--line);
     }
     .logo {
-      font-family: "Amiri", serif;
+      font-family: "Reem Kufi", "Noto Kufi Arabic", sans-serif;
       font-size: 46px;
-      font-weight: 900;
-      letter-spacing: 0;
+      font-weight: 700;
+      letter-spacing: .12em;
+      transform: scaleX(1.06);
+      transform-origin: center;
       background: linear-gradient(90deg, #b56a2a 0%, #d99a42 25%, #f0c66a 50%, #d99a42 75%, #b56a2a 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
       text-align: center;
+    }
+    .logo .extended-ya {
+      display: inline-block;
+      transform: scaleX(1.38);
+      transform-origin: center;
+      margin-inline: .06em;
     }
     nav { display: flex; gap: 28px; }
     nav a { color: var(--ink); text-decoration: none; font-size: 14px; }
@@ -316,7 +324,7 @@
   <div class="shell">
     <header>
       <nav><a href="#">تواصل معنا</a><a href="#">المتجر</a></nav>
-      <div class="logo">أم ريان</div>
+      <div class="logo">أم ر<span class="extended-ya">ي</span>ان</div>
       <div class="actions">
         <a class="whatsapp-btn" id="header-whatsapp" href="https://wa.me/?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%20%D8%A3%D9%85%20%D8%B1%D9%8A%D8%A7%D9%86" target="_blank" rel="noopener">واتساب</a>
       </div>
