@@ -127,6 +127,15 @@
       height: 2px;
       background: linear-gradient(90deg, transparent, #d99a42 55%, #b56a2a);
       box-shadow: 0 2px 8px rgba(217, 154, 66, .38);
+      background-size: 200% 100%;
+      animation: golden-line 3s ease-in-out infinite;
+    }
+    @keyframes golden-line {
+      0%, 100% { background-position: 100% 0; width: 120px; opacity: .65; }
+      50% { background-position: 0 0; width: 150px; opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .intro h1::after { animation: none; }
     }
     .intro p { margin: 0; color: #b78545; font-size: 20px; font-weight: 700; line-height: 1.9; }
     .search {
