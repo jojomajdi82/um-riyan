@@ -359,7 +359,7 @@
 
       <section class="grid" id="product-grid"></section>
 
-      <section class="about-store" id="about-store" aria-labelledby="about-title">
+      <section class="about-store" id="about-store" data-category="بخور" aria-labelledby="about-title">
         <h2 id="about-title">عن المتجر</h2>
         <div class="about-grid">
           <article class="about-item">
@@ -373,6 +373,19 @@
           <article class="about-item">
             <h3>الهبيل والمسك والعنبر</h3>
             <p>تُخلط هذه المكونات مع السكر وأعواد الصندل وبعض العطور المركزة (مثل المجموع والسرتية وبت السودان) لتكوين خلطات بخور فاخرة ومعتقة تُعرف بالـ «شَفَ» أو البخور المخمّر.</p>
+          </article>
+        </div>
+      </section>
+      <section class="about-store" id="about-dalka" data-category="دلكة" aria-labelledby="about-dalka-title" hidden>
+        <h2 id="about-dalka-title">عن المتجر</h2>
+        <div class="about-grid">
+          <article class="about-item">
+            <h3>دلكة المحلب والأعشاب (الدلكة السوداء)</h3>
+            <p>تُعرف بأنها الدلكة الأصلية الأكثر شهرة في السودان، وتُصنع من دقيق الذرة الممزوج بدخان أخشاب الطلح والشاف، مع إضافة مطحون المحلب والقرنفل والصندل والمسك. تتميز بلونها الداكن ورائحتها العطرية القوية، وتعمل على إزالة خلايا الجلد الميت وتنعيم البشرة بعمق.</p>
+          </article>
+          <article class="about-item">
+            <h3>دلكة البرتقال والفواكه</h3>
+            <p>إضافة عصرية مبهجة تجمع بين فوائد التقشير الطبيعي والانتعاش، حيث تُحضّر باستخدام قشور البرتقال المجففة أو الليمون مع دقيق الحبوب والزيوت العطرية. تمنح البشرة إشراقة فورية ورائحة حمضية منعشة تدوم بعد الاستحمام.</p>
           </article>
         </div>
       </section>
@@ -408,12 +421,11 @@
         (category === "all" || p.category === category) &&
         p.name.includes(term)
       );
-      const aboutStore = document.querySelector("#about-store");
-      if (aboutStore) {
-        const showStore = category === "بخور";
-        aboutStore.classList.toggle("hidden", !showStore);
-        aboutStore.toggleAttribute("hidden", !showStore);
-      }
+      document.querySelectorAll(".about-store").forEach(section => {
+        const visible = section.dataset.category === category;
+        section.classList.toggle("hidden", !visible);
+        section.toggleAttribute("hidden", !visible);
+      });
       grid.innerHTML = filtered.map((p, i) => `
         <article class="card">
           <div class="image-wrap">
