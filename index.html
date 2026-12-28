@@ -124,15 +124,15 @@
       right: 0;
       bottom: 0;
       width: 120px;
-      height: 2px;
+      height: 3px;
       background: linear-gradient(90deg, transparent, #d99a42 55%, #b56a2a);
       box-shadow: 0 2px 8px rgba(217, 154, 66, .38);
-      background-size: 200% 100%;
-      animation: golden-line 3s ease-in-out infinite;
+      transform-origin: right center;
+      animation: golden-line 3.2s ease-in-out infinite;
     }
     @keyframes golden-line {
-      0%, 100% { background-position: 100% 0; width: 120px; opacity: .65; }
-      50% { background-position: 0 0; width: 150px; opacity: 1; }
+      0%, 100% { transform: scaleX(.35); opacity: .65; }
+      50% { transform: scaleX(1); opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
       .intro h1::after { animation: none; }
@@ -298,7 +298,6 @@
       .cover-title { right: 20px; bottom: 16px; font-size: 32px; }
       .intro { align-items: flex-start; margin-bottom: 28px; }
       .intro h1 { font-size: 30px; padding-bottom: 12px; }
-      .intro h1::after { width: 92px; }
       .search { display: none; }
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .card { padding: 5px; box-shadow: 0 6px 18px rgba(43, 38, 29, .06); }
